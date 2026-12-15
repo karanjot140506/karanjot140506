@@ -1,3 +1,9 @@
+<a href="https://ghfind.com/u/karanjot140506?ref=badge">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/karanjot140506?theme=dark" />
+    <img src="https://ghfind.com/api/card/mini/karanjot140506?theme=light" alt="GitHub Roast score card" width="440" />
+  </picture>
+</a>
 # 👋 Hi, I'm Karanjot Singh
 
 ### Java Backend Developer | Spring Boot | System Design
