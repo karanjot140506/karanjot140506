@@ -6,7 +6,7 @@
   </picture>
 </a>
 </p>
- 👋 Hi, I'm Karanjot Singh
+<p align="center"> 👋 Hi, I'm Karanjot Singh </p>
 
 ### Java Backend Developer | Spring Boot | System Design
 
