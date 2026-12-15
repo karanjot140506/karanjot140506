@@ -6,9 +6,9 @@
   </picture>
 </a>
 </p>
-<p align="center"> 👋 Hi, I'm Karanjot Singh 
+<p align="center"> 👋 Hi, I'm Karanjot Singh </p>
 
-### Java Backend Developer | Spring Boot | System Design </p>
+ <p align="center"> ### Java Backend Developer | Spring Boot | System Design </p> 
 
 I build backend applications with **Java and Spring Boot**, with a strong focus on **clean architecture, secure APIs, database design, and object-oriented software design**.
 
