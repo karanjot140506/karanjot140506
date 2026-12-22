@@ -300,6 +300,7 @@ Some of my other work includes:
 
 🔗 **[Explore all repositories →](https://github.com/karanjot140506?tab=repositories)**
 
+
 ---
 
 # 🎯 Developer Philosophy
